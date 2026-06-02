@@ -6,7 +6,7 @@ from datetime import datetime
 import math
 
 st.set_page_config(
-    page_title="ADS | Inteligência Geográfica de Coletas Assaí",
+    page_title="ADS | Inteligência Geográfica",
     layout="wide",
     initial_sidebar_state="expanded"
 )
