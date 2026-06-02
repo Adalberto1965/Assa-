@@ -13,7 +13,7 @@ st.set_page_config(
 
 DATA_ATUAL = pd.Timestamp.today().normalize()
 
-st.title("ADS Logística Ambiental | Inteligência Geográfica de Coletas Assaí")
+st.title("ADS Logística Ambiental | Inteligência Geográfica")
 
 st.sidebar.header("Bases de dados")
 historico_file = st.sidebar.file_uploader("Histórico de coletas (.xlsx)", type=["xlsx"])
